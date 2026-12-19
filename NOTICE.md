@@ -25,6 +25,8 @@ Titan Extended for MediaPortal 1.39 is an unofficial community port.
 3. Packaging metadata rebuilt for 1.39: new extension id, English description,
    `Sections` copied from the original package, `Force to uninstall on update`
    set to `no`, dependency on MediaPortal 1.4.0.0 and the 1.4.0.0 skin engine.
+4. 27 files removed that the upstream package shipped as older copies of stock
+   Titan 1.39 files (`settings.xml`, `settings.menu.xml`, 25 `Media` images).
 
 ## Third-party rights
 

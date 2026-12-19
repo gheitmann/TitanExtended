@@ -20,7 +20,7 @@ OUT = os.path.join(ROOT, "packaging", "template.xml")
 NS = uuid.UUID("7f1c9a52-4d8e-4b1e-9d21-3f6a8c2b5e10")
 SKIN_DEST = r"%Skin%\Titan"
 
-VERSION = (5, 0, 1, 6)
+VERSION = (5, 0, 1, 7)
 
 
 def relpath(path: str) -> str:
@@ -73,7 +73,7 @@ def main() -> None:
     root.append(original_sections())
 
     general = ET.SubElement(root, "GeneralInfo")
-    ET.SubElement(general, "Name").text = "Titan Extended 5.0.1.6 (MP 1.39)"
+    ET.SubElement(general, "Name").text = "Titan Extended 5.0.1.7 (MP 1.39)"
     ET.SubElement(general, "Id").text = str(NS)
     ET.SubElement(general, "Author").text = "ncoH; 1.39 port by gheitmann"
     ET.SubElement(general, "HomePage").text = "https://github.com/gheitmann/TitanExtended"
@@ -85,6 +85,9 @@ def main() -> None:
         "GlobalSearch, MyExtensions2 and the 'DWHD Home' Basic Home theme. Unofficial "
         "MediaPortal 1.39 port (x86 and x64), original by ncoH.")
     ET.SubElement(general, "VersionDescription").text = (
+        "5.0.1.7: 27 stock Titan 1.39 files that the upstream package carried as older copies are no longer installed: "
+        "settings.xml, settings.menu.xml (older layout with an undefined SettingsToggleButton style) and 25 Media images; "
+        "the package only adds files to the Titan skin folder. "
         "5.0.1.6: MediaPortal 1.39 port. Font references updated to names Titan 1.39 defines "
         "(font8 -> font11, font9 -> font12, font16 -> TitanLight16, font24 -> font22, "
         "mediastream10tc -> font10; 42 references in 9 files). Theme versions verified against "
