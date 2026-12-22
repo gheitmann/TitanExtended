@@ -20,7 +20,7 @@ OUT = os.path.join(ROOT, "packaging", "template.xml")
 NS = uuid.UUID("7f1c9a52-4d8e-4b1e-9d21-3f6a8c2b5e10")
 SKIN_DEST = r"%Skin%\Titan"
 
-VERSION = (5, 0, 1, 7)
+VERSION = (5, 0, 1, 126)
 
 
 def relpath(path: str) -> str:
@@ -73,7 +73,7 @@ def main() -> None:
     root.append(original_sections())
 
     general = ET.SubElement(root, "GeneralInfo")
-    ET.SubElement(general, "Name").text = "Titan Extended 5.0.1.7 (MP 1.39)"
+    ET.SubElement(general, "Name").text = "Titan Extended 5.0.1.126 (MP 1.39)"
     ET.SubElement(general, "Id").text = str(NS)
     ET.SubElement(general, "Author").text = "ncoH; 1.39 port by gheitmann"
     ET.SubElement(general, "HomePage").text = "https://github.com/gheitmann/TitanExtended"
@@ -82,9 +82,15 @@ def main() -> None:
     version(ET.SubElement(general, "Version"), *VERSION)
     ET.SubElement(general, "ExtensionDescription").text = (
         "Titan Extended - additional windows for the Titan skin: IMDb+, My Films, BrowseTheWeb, "
-        "GlobalSearch, MyExtensions2 and the 'DWHD Home' Basic Home theme. Unofficial "
+        "GlobalSearch, MyExtensions2, Rockstar and the 'DWHD Home' Basic Home theme. Unofficial "
         "MediaPortal 1.39 port (x86 and x64), original by ncoH.")
     ET.SubElement(general, "VersionDescription").text = (
+        "5.0.1.126: synced with upstream master 5.0.1.125 (adds Rockstar window); "
+        "removed the remaining stock Titan 1.39 overrides (GlobalSearch.Music, GlobalSearch.Music.Details, "
+        "button_shutdown_focus/nofocus, hover_worldweather); supplied missing DWHD Home and MyFilms assets "
+        "from DefaultWideHD or mapped them to Titan assets; fixed font18/Segoe Light18 to TitanLight16, "
+        "common.overlays.xml to common.overlay.xml and added the missing DWHD Home video preview control 99. "
+        "Checked together with the overhauled Titan skin via scripts/check_titan_skin.py --extended: 0 errors. "
         "5.0.1.7: 27 stock Titan 1.39 files that the upstream package carried as older copies are no longer installed: "
         "settings.xml, settings.menu.xml (older layout with an undefined SettingsToggleButton style) and 25 Media images; "
         "the package only adds files to the Titan skin folder. "
@@ -95,7 +101,7 @@ def main() -> None:
         "5.0.1.5: last upstream release by ncoH.")
     ET.SubElement(general, "DevelopmentStatus").text = "Stable"
     ET.SubElement(general, "OnlineLocation")
-    ET.SubElement(general, "ReleaseDate").text = "2026-12-14T00:00:00"
+    ET.SubElement(general, "ReleaseDate").text = "2026-12-22T00:00:00"
     ET.SubElement(general, "Tags").text = "skin,titan,extension"
     ET.SubElement(general, "Location")
     ET.SubElement(general, "PlatformCompatibility").text = "AnyCPU"

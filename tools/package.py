@@ -1,4 +1,4 @@
-"""Create the TITANIUS .mpe1 from packaging/indexed.xml.
+"""Create the Titan Extended .mpe1 from packaging/indexed.xml.
 
 The file list comes from the MpeCore-regenerated description, so the serialized
 UniqueFileList and the payload always agree.
@@ -17,7 +17,7 @@ DEFAULT_XML = os.path.join(ROOT, "packaging", "indexed.xml")
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output", default=os.path.join(ROOT, "dist", "TITANIUS-1.8.0.0-MP139.mpe1"))
+    parser.add_argument("--output", default=os.path.join(ROOT, "dist", "TitanExtended-5.0.1.126-MP139.mpe1"))
     args = parser.parse_args()
 
     root = ET.parse(DEFAULT_XML).getroot()

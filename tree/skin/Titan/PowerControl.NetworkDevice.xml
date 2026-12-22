@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <controls>
  <control>
@@ -152,7 +152,7 @@
       <id>1</id>
       <posX>515</posX>
       <posY>310</posY>
-		  <texture>seperator.png</texture>
+		  <texture>settings_separator.png</texture>
 		  <width>1050</width>
 		  <height>3</height>
 		  <animation effect="fade" time="300">WindowOpen</animation>

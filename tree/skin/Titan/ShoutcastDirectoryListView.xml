@@ -96,7 +96,7 @@
 		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
 		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
 		<visible>[!control.hasthumb(500)|string.equals(#fanarthandler.music.artisthumb.play,defaultFolderBig.png)]</visible>
-		<texture flipY="true" diffuse="Thumb_Mask.png" mask="music_listview_mask.png">DefaultMyradioBig.png</texture>
+		<texture flipY="true" diffuse="Thumb_Mask.png" mask="Thumb_Mask.png">DefaultMyradioBig.png</texture>
 	</control>
 
 	<control>
@@ -107,7 +107,7 @@
 		<posY>410</posY>
 		<width>350</width>
 		<height>350</height>
-		<texture flipY="true" diffuse="Thumb_Mask.png" mask="music_listview_mask.png">#fanarthandler.music.artisthumb.play</texture>
+		<texture flipY="true" diffuse="Thumb_Mask.png" mask="Thumb_Mask.png">#fanarthandler.music.artisthumb.play</texture>
 		<visible>[!string.equals(#fanarthandler.music.artisthumb.play,defaultFolderBig.png)]</visible>
 		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
 		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>

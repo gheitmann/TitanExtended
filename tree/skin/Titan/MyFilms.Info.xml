@@ -56,7 +56,7 @@
 				<posY>223</posY>
 				<width>58</width>
 				<height>59</height>
-				<texture>info.png</texture>
+				<texture>iconInfo.png</texture>
 				<visible>Control.HasFocus(80)</visible>
 			</control>
 			

@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <id>7983</id>
   <defaultcontrol>2</defaultcontrol>
@@ -10,7 +10,7 @@
   <controls>
     <import>common.window.background.xml</import>
     <import>common.time.xml</import>
-    <import>common.overlays.xml</import>
+    <import>common.overlay.xml</import>
     <import>PowerControl.Menu.xml</import>
     <import>PowerControl.NetworkDevice.xml</import>
 	

@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
 	<id>7991</id>
 	<defaultcontrol>3</defaultcontrol>
@@ -44,7 +44,7 @@
 			<posX>125</posX>
 			<posY>25</posY>
 			<label>#header.label</label>
-			<font>font18</font>
+			<font>TitanLight16</font>
 			<align>left</align>
 			<textcolor>ffa9d0f7</textcolor>
 			<animation effect="fade" start="100" end="0" time="500">Hidden</animation>

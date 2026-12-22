@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <window>
   <!-- 
   This is the main pandora skin file and should contain all screen elements that are common
@@ -609,7 +609,7 @@
       <control>
         <description>Pause Indicator</description>
         <type>image</type>
-        <texture>pause_enabled.png</texture>
+        <texture>topbar_pause.png</texture>
         <posX>935</posX>
         <posY>345</posY>
         <width>39</width>

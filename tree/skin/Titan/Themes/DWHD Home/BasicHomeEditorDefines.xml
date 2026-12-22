@@ -1105,7 +1105,7 @@ editor.inuse
   <define property="true" evaluateNow="true">#HOME10.plugin:HTPC Info</define>
   <define property="true" evaluateNow="true">#HOME10.hyperlink:7972</define>
   <define property="true" evaluateNow="true">#HOME10.parameter:</define>
-  <define property="true" evaluateNow="true">#HOME10.hover:hover_htpcinfo.png</define>
+  <define property="true" evaluateNow="true">#HOME10.hover:hover_htpciconInfo.png</define>
   <define property="true" evaluateNow="true">#HOME10.background:Animations\BasicHome\htpcinfo.jpg</define>
   <define property="true" evaluateNow="true">#HOME10.iconfocus:tb_menu.png</define>
   <define property="true" evaluateNow="true">#HOME10.iconnofocus:tb_menuNF.png</define>

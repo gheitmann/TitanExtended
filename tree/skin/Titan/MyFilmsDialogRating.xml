@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
 	<id>7988</id>
 	<defaultcontrol>10</defaultcontrol>
@@ -28,7 +28,7 @@
             <type>label</type>
             <posX>470</posX>
             <posY>261</posY>
-            <font>Segoe Light18</font>
+            <font>TitanLight16</font>
             <textcolor>ff85cffe</textcolor>
 			<width>420</width>
             <label>934</label>
@@ -120,7 +120,7 @@
             <posX>570</posX>
             <posY>480</posY>
             <width>210</width>
-            <textureFocus>button-small-focus.png</textureFocus>
+            <textureFocus>settings_button_small_focus.png</textureFocus>
             <label>186</label>
 			<textalign>center</textalign>
             <textYOff>0</textYOff>

@@ -5,7 +5,7 @@ Titan Extended for MediaPortal 1.39 is an unofficial community port.
 ## Original project
 
 - Name: Titan Extended
-- Version used as the base: 5.0.1.5
+- Version used as the base: 5.0.1.125 (master), originally ported from 5.0.1.5
 - Author: ncoH
 - Distribution: MediaPortal extension repository
   (https://www.team-mediaportal.com/extensions/skins/widescreen/titan-extended)
@@ -27,6 +27,15 @@ Titan Extended for MediaPortal 1.39 is an unofficial community port.
    set to `no`, dependency on MediaPortal 1.4.0.0 and the 1.4.0.0 skin engine.
 4. 27 files removed that the upstream package shipped as older copies of stock
    Titan 1.39 files (`settings.xml`, `settings.menu.xml`, 25 `Media` images).
+
+5. Upstream master sync (5.0.1.125) and compatibility fixes:
+   - added `rockstar.xml`;
+   - removed remaining stock file overrides (`GlobalSearch.Music*.xml`,
+     `button_shutdown_*`, `hover_worldweather.png`);
+   - supplied missing DWHD Home/MyFilms resources from DefaultWideHD or mapped
+     references to existing Titan assets;
+   - mapped `font18` and `Segoe Light18` to `TitanLight16`, fixed
+     `common.overlays.xml` import and added hidden DWHD Home control 99.
 
 ## Third-party rights
 

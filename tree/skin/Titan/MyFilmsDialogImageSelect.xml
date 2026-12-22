@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <id>7997</id>
   <defaultcontrol>3</defaultcontrol>
@@ -13,7 +13,7 @@
       <id>0</id>
       <width>1280</width>
       <height>720</height>
-      <texture>bg.jpg</texture>
+      <texture>background.png</texture>
       <colordiffuse>efffffff</colordiffuse>
       <animation effect="fade" time="50">WindowClose</animation>
       <animation effect="fade" time="500">WindowOpen</animation>
@@ -40,7 +40,7 @@
       <posY>0</posY>
       <width>771</width>
       <height>720</height>
-      <texture>bg_right.png</texture>
+      <texture>background.png</texture>
       <colorDiffuse>ffffffff</colorDiffuse>
     </control>
     <!-- 		<control>
@@ -91,7 +91,7 @@
       <posY>47</posY>
       <width>740</width>
       <height>53</height>
-      <texture>bg_facade_line_nofocus.png</texture>
+      <texture>hiddenmenu_separator.png</texture>
       <colordiffuse>77ffffff</colordiffuse>
       <animation effect="fade" time="500" reversible="false">WindowOpen</animation>
     </control>
@@ -121,10 +121,10 @@
         <itemWidth>66</itemWidth>
         <itemHeight>94</itemHeight>
         <keepaspectratio>yes</keepaspectratio>
-        <textureFocus>bg_facade_line_focus.png</textureFocus>
-        <textureNoFocus>bg_facade_line_nofocus.png</textureNoFocus>
+        <textureFocus>hiddenmenu_separator.png</textureFocus>
+        <textureNoFocus>hiddenmenu_separator.png</textureNoFocus>
         <textureHeight>110</textureHeight>
-        <font>font18</font>
+        <font>TitanLight16</font>
         <spaceBetweenItems>0</spaceBetweenItems>
         <remoteColor>#ColorOffline</remoteColor>
         <playedColor>#ColorPlayed</playedColor>

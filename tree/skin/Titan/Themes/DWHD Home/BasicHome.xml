@@ -61,5 +61,15 @@
   <import>common.time.xml</import>
   <import>common.Scraper.xml</import>
   
+  <control>
+    <description>Video preview window (hidden compatibility control)</description>
+    <type>videowindow</type>
+    <id>99</id>
+    <posX>0</posX>
+    <posY>0</posY>
+    <width>1</width>
+    <height>1</height>
+    <visible>false</visible>
+  </control>
 </controls>
 </window>

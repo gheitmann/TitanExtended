@@ -474,7 +474,7 @@
         <posY>415</posY>
         <height>272</height>
         <width>402</width>
-        <texture>preview_focus.png</texture>
+        <texture>settings_button_focus.png</texture>
         <visible>!skin.hastheme(Smart One)+control.hasthumb(61149)+[control.hasfocus(770101)|control.hasfocus(770102)|control.hasfocus(770103)|control.hasfocus(770104)|control.hasfocus(770105)|control.hasfocus(770106)|control.hasfocus(770107)|control.hasfocus(770108)|control.hasfocus(770109)|control.hasfocus(770110)]</visible>
       </control>
 

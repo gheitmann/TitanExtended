@@ -539,7 +539,7 @@
   			<posY>218</posY>
   			<width>1903</width>
   			<height>497</height>
-  			<texture>panel_now_playing_info.png</texture>
+  			<texture>panel_now_playing_iconInfo.png</texture>
   			<visible>string.equals(#skin.mymusic.info,ArtistInfo) | string.equals(#skin.mymusic.info,AlbumInfo)</visible>
   			<animation effect="fade" start="100" end="0" time="250" reversible="false">Hidden</animation>
   			<animation effect="fade" start="0" end="100" time="250" reversible="false">Visible</animation>
