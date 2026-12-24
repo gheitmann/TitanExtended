@@ -11,9 +11,9 @@ It only **adds** files to `%Skin%\Titan` - it never replaces core Titan files.
 
 | Item | Value |
 |---|---|
-| Version | 5.0.1.126 (port) |
+| Version | 5.0.1.127 (port) |
 | Upstream base | 5.0.1.125 (master) |
-| Package | `TitanExtended-5.0.1.126-MP139.mpe1`, 185 files |
+| Package | `TitanExtended-5.0.1.127-MP139.mpe1`, 157 files |
 | Requirement | MediaPortal 1.39 with the bundled Titan skin |
 | Architecture | AnyCPU - one package for x86 and x64 |
 | Extended skin check | 0 errors with `scripts/check_titan_skin.py --extended` from the MediaPortal-1 Titan branch |
@@ -33,7 +33,11 @@ It only **adds** files to `%Skin%\Titan` - it never replaces core Titan files.
 - **Stock files removed:** older copies of stock Titan 1.39 files are not
   installed: `settings.xml`, `settings.menu.xml`, `GlobalSearch.Music.xml`,
   `GlobalSearch.Music.Details.xml`, the Pandora/overlay/button images and
-  `hover_worldweather.png`. The core Titan skin keeps its own files.
+  `hover_worldweather.png`. 5.0.1.127 also drops the 28 files that the stock
+  Titan skin now ships itself: the plugin layouts for MyFilms, MyLyrics,
+  MyExtensions2, IMDb+, PowerControl, SleepControl and SubCentral, the plugin
+  media for IMDb+, MyFilms, MovingPictures, MP-TVSeries, SubCentral and Trakt
+  and `common.window.background.xml`. The core Titan skin keeps its own files.
 - **Upstream parity:** synced with upstream master 5.0.1.125, including the
   Rockstar window (`rockstar.xml`).
 - **Extended checks:** `MediaPortal-1/scripts/check_titan_skin.py` accepts
@@ -58,10 +62,10 @@ To use a theme, open the Titan skin settings and pick **DWHD Home** or
 
 | Check | Result |
 |---|---|
-| Combined Titan + TitanExtended check | PASS, 0 errors, 3 baseline duplicate-window warnings |
+| Combined Titan + TitanExtended check | PASS, 0 errors, 3 baseline duplicate-window warnings plus documented plugin layout gaps |
 | Stock-file replacements | 0 |
 | `DWHD Home` / `Christmas` runtime | theme loaded; 1 RSS baseline error, 2 engine warnings, 0 missing controls |
-| Package | 185 payload files, 26.561.821 bytes, SHA-256 `4a3347...d3ca0` |
+| Package | 157 payload files, 20.478.489 bytes, SHA-256 `b5309daf...53953dc` |
 
 Credits: Titan Extended by **ncoH**; port, resource fixes and packaging by
 gheitmann. Titan skin by **Joost** and the MediaPortal team.

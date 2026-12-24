@@ -20,7 +20,7 @@ OUT = os.path.join(ROOT, "packaging", "template.xml")
 NS = uuid.UUID("7f1c9a52-4d8e-4b1e-9d21-3f6a8c2b5e10")
 SKIN_DEST = r"%Skin%\Titan"
 
-VERSION = (5, 0, 1, 126)
+VERSION = (5, 0, 1, 127)
 
 
 def relpath(path: str) -> str:
@@ -73,7 +73,7 @@ def main() -> None:
     root.append(original_sections())
 
     general = ET.SubElement(root, "GeneralInfo")
-    ET.SubElement(general, "Name").text = "Titan Extended 5.0.1.126 (MP 1.39)"
+    ET.SubElement(general, "Name").text = "Titan Extended 5.0.1.127 (MP 1.39)"
     ET.SubElement(general, "Id").text = str(NS)
     ET.SubElement(general, "Author").text = "ncoH; 1.39 port by gheitmann"
     ET.SubElement(general, "HomePage").text = "https://github.com/gheitmann/TitanExtended"
@@ -85,6 +85,12 @@ def main() -> None:
         "GlobalSearch, MyExtensions2, Rockstar and the 'DWHD Home' Basic Home theme. Unofficial "
         "MediaPortal 1.39 port (x86 and x64), original by ncoH.")
     ET.SubElement(general, "VersionDescription").text = (
+        "5.0.1.127: Titan now owns the plugin layouts and plugin media itself; removed the 28 files that the "
+        "stock Titan skin ships (plugin layouts for MyFilms, MyLyrics, MyExtensions2, IMDb+, PowerControl, "
+        "SleepControl, SubCentral, plugin media for IMDb+, MyFilms, MovingPictures, MP-TVSeries, SubCentral "
+        "and Trakt, plus common.window.background.xml). "
+        "Checked together with the overhauled Titan skin via scripts/check_titan_skin.py --extended: 0 errors, "
+        "0 stock replacements. "
         "5.0.1.126: synced with upstream master 5.0.1.125 (adds Rockstar window); "
         "removed the remaining stock Titan 1.39 overrides (GlobalSearch.Music, GlobalSearch.Music.Details, "
         "button_shutdown_focus/nofocus, hover_worldweather); supplied missing DWHD Home and MyFilms assets "
@@ -101,7 +107,7 @@ def main() -> None:
         "5.0.1.5: last upstream release by ncoH.")
     ET.SubElement(general, "DevelopmentStatus").text = "Stable"
     ET.SubElement(general, "OnlineLocation")
-    ET.SubElement(general, "ReleaseDate").text = "2026-12-22T00:00:00"
+    ET.SubElement(general, "ReleaseDate").text = "2026-12-24T00:00:00"
     ET.SubElement(general, "Tags").text = "skin,titan,extension"
     ET.SubElement(general, "Location")
     ET.SubElement(general, "PlatformCompatibility").text = "AnyCPU"
