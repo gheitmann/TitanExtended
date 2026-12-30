@@ -62,7 +62,7 @@
 	<control>
 		<description>Poster shadow</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>145</posX>
 		<posY>355</posY>
 		<width>486</width>
@@ -75,7 +75,7 @@
 	<control>
 		<description>Poster glow</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>145</posX>
 		<posY>355</posY>
 		<width>486</width>
@@ -116,7 +116,7 @@
 	<control>
 		<description>Number of items Label</description>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
         	<posX>95</posX>
         	<posY>840</posY>
         	<align>left</align>
@@ -130,7 +130,7 @@
 	<control>
 		<description>listeners label</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>95</posX>
 		<posY>870</posY>
 		<width>580</width>
@@ -145,7 +145,7 @@
 	<control>
 		<description>genre label</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>95</posX>
 		<posY>900</posY>
 		<width>580</width>
@@ -160,7 +160,7 @@
 	<control>
 		<description>meta label</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>95</posX>
 		<posY>930</posY>
 		<width>580</width>
@@ -175,7 +175,7 @@
 	<control>
 		<description>Selected item Label</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>200</posX>
 		<posY>1015</posY>
 		<width>1520</width>

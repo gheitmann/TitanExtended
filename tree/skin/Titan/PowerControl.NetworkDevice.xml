@@ -29,7 +29,7 @@
     <control>
       <description>Network Device 0 Description</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>760</posX>
       <posY>235</posY>
       <label>#PowerControl.NetworkDevice0Type #PowerControl.NetworkDevice0Description</label>
@@ -40,7 +40,7 @@
     <control>
       <description>Network Device 0 State</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1750</posX>
       <posY>235</posY>
       <label>(#PowerControl.NetworkDevice0State)</label>
@@ -137,7 +137,7 @@
     <control>
       <description>Network Device 0 Alive</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>645</posX>
       <posY>275</posY>
 		  <texture>#PowerControl.NetworkDevice0AliveImage</texture>
@@ -149,7 +149,7 @@
     <control>
       <description>Separator Image</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>515</posX>
       <posY>310</posY>
 		  <texture>settings_separator.png</texture>
@@ -162,7 +162,7 @@
     <control>
       <description>Network Device 1 Image</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>625</posX>
       <posY>350</posY>
       <width>128</width>
@@ -174,7 +174,7 @@
     <control>
       <description>Network Device 1 Description</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>760</posX>
       <posY>385</posY>
       <label>#PowerControl.NetworkDevice1Type #PowerControl.NetworkDevice0Description</label>
@@ -185,7 +185,7 @@
     <control>
       <description>Network Device 1 State</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1750</posX>
       <posY>385</posY>
       <label>(#PowerControl.NetworkDevice1State)</label>
@@ -282,7 +282,7 @@
     <control>
       <description>Network Device 1 Alive</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>645</posX>
       <posY>425</posY>
 		  <texture>#PowerControl.NetworkDevice1AliveImage</texture>
@@ -295,7 +295,7 @@
     <control>
       <description>Network Device 2 Image</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>625</posX>
       <posY>500</posY>
       <width>128</width>
@@ -307,7 +307,7 @@
     <control>
       <description>Network Device 2 Description</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>760</posX>
       <posY>535</posY>
       <label>#PowerControl.NetworkDevice2Type #PowerControl.NetworkDevice2Description</label>
@@ -318,7 +318,7 @@
     <control>
       <description>Network Device 2 State</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1750</posX>
       <posY>535</posY>
       <label>(#PowerControl.NetworkDevice2State)</label>
@@ -415,7 +415,7 @@
     <control>
       <description>Network Device 2 Alive</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>645</posX>
       <posY>575</posY>
 		  <texture>#PowerControl.NetworkDevice2AliveImage</texture>
@@ -428,7 +428,7 @@
     <control>
       <description>Network Device 3 Image</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>625</posX>
       <posY>650</posY>
       <width>128</width>
@@ -440,7 +440,7 @@
     <control>
       <description>Network Device 3 Description</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>760</posX>
       <posY>685</posY>
       <label>#PowerControl.NetworkDevice3Type #PowerControl.NetworkDevice3Description</label>
@@ -451,7 +451,7 @@
     <control>
       <description>Network Device 3 State</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1750</posX>
       <posY>685</posY>
       <label>(#PowerControl.NetworkDevice3State)</label>
@@ -548,7 +548,7 @@
     <control>
       <description>Network Device 3 Alive</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>645</posX>
       <posY>735</posY>
 		  <texture>#PowerControl.NetworkDevice3AliveImage</texture>
@@ -561,7 +561,7 @@
     <control>
       <description>Network Device 4 Image</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>625</posX>
       <posY>800</posY>
       <width>128</width>
@@ -573,7 +573,7 @@
     <control>
       <description>Network Device 4 Description</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>760</posX>
       <posY>835</posY>
       <label>#PowerControl.NetworkDevice4Type #PowerControl.NetworkDevice4Description</label>
@@ -584,7 +584,7 @@
     <control>
       <description>Network Device 4 State</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1750</posX>
       <posY>835</posY>
       <label>(#PowerControl.NetworkDevice4State)</label>
@@ -681,7 +681,7 @@
     <control>
       <description>Network Device 4 Alive</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>645</posX>
       <posY>875</posY>
 		  <texture>#PowerControl.NetworkDevice4AliveImage</texture>

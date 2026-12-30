@@ -67,7 +67,7 @@
     <control>
     <description>List Lines</description>
     <type>image</type>
-    <id>1</id>
+    <id>0</id>
         <posX>800</posX>
         <posY>385</posY>
     <width>1029</width>
@@ -264,7 +264,7 @@
     </control>
 
     <control>
-        <id>1</id>
+        <id>0</id>
         <type>image</type>
         <posX>0</posX>
         <posY>440</posY>
@@ -318,7 +318,7 @@
     <control>
         <description>Menu label</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>116</posX>
         <posY>100</posY>
         <label>924</label>
@@ -501,7 +501,7 @@
 
     <control>
       <description>Song</description>
-      <id>1</id>
+      <id>0</id>
       <type>label</type>
       <label>#selecteditem</label>
     <posX>200</posX>
