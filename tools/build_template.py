@@ -7,11 +7,9 @@ package, Force to uninstall = no.
 """
 from __future__ import annotations
 
-import copy
 import os
 import uuid
 import xml.etree.ElementTree as ET
-import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TREE = os.path.join(ROOT, "tree", "skin", "Titan")
@@ -45,10 +43,8 @@ def dependency(items: ET.Element, kind: str, minimum, maximum, warn_only: bool, 
     ET.SubElement(item, "Condition").text = "None"
 
 
-def original_sections() -> ET.Element:
-    with zipfile.ZipFile(ORIGINAL) as archive:
-        root = ET.fromstring(archive.read("MediaPortalExtension.xml"))
-    return copy.deepcopy(root.find("Sections"))
+def installer_sections() -> ET.Element:
+    return ET.parse(os.path.join(ROOT, "tools", "sections.xml")).getroot()
 
 
 def main() -> None:
@@ -70,7 +66,7 @@ def main() -> None:
     dependency(deps, "Installer", (1, 4, 0, 0), (1, 999, 999, 999), True, message)
     dependency(deps, "Skin", (1, 4, 0, 0), (1, 4, 0, 0), False, "Requires MP skin engine 1.4.0.0.")
 
-    root.append(original_sections())
+    root.append(installer_sections())
 
     general = ET.SubElement(root, "GeneralInfo")
     ET.SubElement(general, "Name").text = "Titan Extended 5.0.1.127 (MP 1.39)"
