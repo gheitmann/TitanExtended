@@ -1,5 +1,13 @@
 # Titan Extended for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/skins/widescreen/titan-extended
+- Original author(s): ncoH
+- Licence: No licence file in the original package; no licence is claimed. All rights remain with the author.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Unofficial port of **Titan Extended** (upstream 5.0.1.125 by *ncoH*) to MediaPortal
 1.39, x86 and x64. Titan Extended adds windows to the Titan skin that ships with
 MediaPortal 1.39: IMDb+, My Films, BrowseTheWeb, GlobalSearch, MyExtensions2,
